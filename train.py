@@ -90,11 +90,11 @@ def main():
         raise ValueError("Training and validation splits overlap")
     print("Training samples", len(train_names), "validation samples", len(val_names))
     selections = [
-        train(training, validation, seed, args.output / f"seed_{seed}", device, args.save_all)
+        train(training, validation, seed, args.output, device, args.save_all)
         for seed in args.seeds
     ]
     best = max(selections, key=lambda row: (row["val_macro_f1"], -row["val_loss"]))
-    print("Best validation checkpoint:", args.output / f"seed_{best['seed']}" / "validation.pth")
+    print("Best validation checkpoint:", args.output / f"best['seed']" / "validation.pth")
 
 
 if __name__ == "__main__":
