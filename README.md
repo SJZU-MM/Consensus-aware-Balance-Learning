@@ -36,7 +36,7 @@ data/
 python train.py --data data
 ```
 
-The best validation checkpoint is saved to `runs/seed_43/best.pth`.
+The best validation checkpoint is saved to `runs/best.pth`.
 
 ## Testing
 
@@ -46,11 +46,9 @@ Run the included reproduction checkpoint from the repository root.
 python evaluate.py --data data --checkpoint weights/best.pth
 ```
 
-To test your own model, replace `weights/best.pth` with `runs/seed_43/best.pth`. Predictions and metrics are saved to `results/test/`.
-
 ## Results
 
-SexTok results reported in [Tables 1 and 2 of the original paper](https://iccvm.org/2025/papers/lncs/291.pdf#page=6).
+SexTok results reported in [Tables 1 and 2 of the paper](https://iccvm.org/2025/papers/lncs/291.pdf#page=6).
 
 | Accuracy | Micro-P | Micro-R | Micro-F1 | Macro-P | Macro-R | Macro-F1 |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
