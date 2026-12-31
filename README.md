@@ -12,18 +12,23 @@ python -m pip install -r requirements.txt --extra-index-url https://download.pyt
 
 ## Data
 
-Provide the SexTok split files and precomputed features under `data/`. For testing, only `test.csv` and the test visual features are required.
+Download the annotations and video URLs from the [official SexTok repository](https://github.com/beingenfa/SexTok/tree/main/data). See the [original dataset paper](https://aclanthology.org/2023.findings-acl.365/) for details.
+
+After extracting CLIP and AST features, organize the files as follows.
 
 ```text
 data/
-├── feature_csv/{train,val,test}.csv
-├── feature_v/{train,val,test}/<class>/<f_name>.npy
-└── feature_a/train/<class>/<f_name>.npz
+├── feature_csv/
+│   ├── train.csv
+│   ├── val.csv
+│   └── test.csv
+├── feature_v/
+│   ├── train/<class>/<f_name>.npy
+│   ├── val/<class>/<f_name>.npy
+│   └── test/<class>/<f_name>.npy
+└── feature_a/
+    └── train/<class>/<f_name>.npz
 ```
-
-Use the CSV header `f_name,s_name,c_name,gt_label` with rows such as `video_001,test,educative,0`.
-Class folders are `educative` (0), `others` (1), and `suggestive` (2).
-Visual files contain 512-D CLIP features. Audio files store 768-D AST features under `frame_feature`.
 
 ## Training
 
