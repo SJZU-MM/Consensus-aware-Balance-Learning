@@ -12,7 +12,7 @@ python -m pip install -r requirements.txt --extra-index-url https://download.pyt
 
 ## Data
 
-Download the annotations and video URLs from the [official SexTok repository](https://github.com/beingenfa/SexTok/tree/main/data). See the [original dataset paper](https://aclanthology.org/2023.findings-acl.365/) for details.
+Download the annotations and video URLs from the [official SexTok repository](https://github.com/beingenfa/SexTok/tree/main/data). See the [dataset paper](https://aclanthology.org/2023.findings-acl.365/) for details.
 
 After extracting CLIP and AST features, organize the files as follows.
 
